@@ -1,0 +1,67 @@
+:root {
+  /* Brand palette */
+  --navy: #213c51;
+  --blue: #6594b1;
+  --white: #ffffff;
+
+  /* Surfaces */
+  --bg-page: #ffffff;
+  --bg-subtle: #f8fafc;
+  --bg-muted: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-input: #ffffff;
+  --bg-nav: #213c51;
+  --bg-footer: #213c51;
+
+  /* Text */
+  --text-primary: #213c51;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-on-dark: #ffffff;
+  --text-on-dark-muted: rgba(255, 255, 255, 0.75);
+
+  /* Accents */
+  --accent: #6594b1;
+  --accent-hover: #5489a8;
+  --accent-light: rgba(101, 148, 177, 0.12);
+  --accent-gradient: linear-gradient(135deg, #6594b1 0%, #7eb3cf 100%);
+  --navy-gradient: linear-gradient(135deg, #213c51 0%, #2d5168 100%);
+
+  /* Borders & shadows */
+  --border: #e2e8f0;
+  --border-accent: rgba(101, 148, 177, 0.35);
+  --shadow-xs: 0 1px 2px rgba(33, 60, 81, 0.04);
+  --shadow-sm: 0 4px 12px rgba(33, 60, 81, 0.06);
+  --shadow-md: 0 8px 24px rgba(33, 60, 81, 0.08);
+  --shadow-lg: 0 16px 48px rgba(33, 60, 81, 0.1);
+  --shadow-hover: 0 12px 32px rgba(101, 148, 177, 0.18);
+
+  /* Semantic */
+  --danger: #dc2626;
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+  --success: #16a34a;
+  --success-bg: #f0fdf4;
+  --warning: #ca8a04;
+  --warning-bg: #fefce8;
+
+  /* Severity (tables) */
+  --sev-critical-bg: #fef2f2;
+  --sev-critical-border: #ef4444;
+  --sev-high-bg: #fff7ed;
+  --sev-high-border: #f97316;
+  --sev-medium-bg: #fefce8;
+  --sev-medium-border: #eab308;
+  --sev-low-bg: #f0fdf4;
+  --sev-low-border: #22c55e;
+
+  /* Layout */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --max-width: 1200px;
+  --nav-height: 64px;
+  --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
